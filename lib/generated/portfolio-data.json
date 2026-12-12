@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T12:53:00.181076510+00:00",
+  "lastUpdated": "2026-12-12T13:00:31.079247418+00:00",
   "profile": {
     "role": "Systems & Full-Stack Developer",
     "bio": "Engineer specializing in TypeScript, Rust, JavaScript, C++20. Architect of cp-workspace (⚡ Lightweight, cross-platform competitive programming setup for C++ in VS Code with auto-compiler detection and fast I/O). Passionate about building high-performance, clean-architecture software and developer tools.",
@@ -270,9 +270,9 @@
   "leetcode": {
     "username": "devsagarkrjha",
     "totalSolved": 722,
-    "easySolved": 208,
-    "mediumSolved": 364,
+    "easySolved": 207,
+    "mediumSolved": 365,
     "hardSolved": 150,
-    "totalQuestions": 4110
+    "totalQuestions": 4138
   }
 }
