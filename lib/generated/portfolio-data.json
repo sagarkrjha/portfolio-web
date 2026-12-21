@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-20T02:53:52.873819295+00:00",
+  "lastUpdated": "2026-12-21T03:11:54.666539302+00:00",
   "profile": {
     "role": "Systems & Full-Stack Developer",
-    "bio": "Engineer specializing in TypeScript, Rust, JavaScript, C++20. Architect of cp-workspace (⚡ Lightweight, cross-platform competitive programming setup for C++ in VS Code with auto-compiler detection and fast I/O). Passionate about building high-performance, clean-architecture software and developer tools.",
+    "bio": "Engineer specializing in TypeScript, Rust, C++20, JavaScript. Architect of cp-workspace (⚡ Lightweight, cross-platform competitive programming setup for C++ in VS Code with auto-compiler detection and fast I/O). Passionate about building high-performance, clean-architecture software and developer tools.",
     "totalRepos": 8,
     "totalStars": 16,
     "primaryLanguages": [
       "TypeScript",
       "Rust",
-      "JavaScript",
-      "C++20"
+      "C++20",
+      "JavaScript"
     ],
     "activeProjectsCount": 4
   },
@@ -273,6 +273,6 @@
     "easySolved": 207,
     "mediumSolved": 365,
     "hardSolved": 150,
-    "totalQuestions": 4147
+    "totalQuestions": 4151
   }
 }
