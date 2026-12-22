@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-21T03:11:54.666539302+00:00",
+  "lastUpdated": "2026-12-22T04:54:44.194890695+00:00",
   "profile": {
     "role": "Systems & Full-Stack Developer",
-    "bio": "Engineer specializing in TypeScript, Rust, C++20, JavaScript. Architect of cp-workspace (⚡ Lightweight, cross-platform competitive programming setup for C++ in VS Code with auto-compiler detection and fast I/O). Passionate about building high-performance, clean-architecture software and developer tools.",
+    "bio": "Engineer specializing in TypeScript, Rust, JavaScript, C++20. Architect of codeshelf (Local-first snippet & knowledge system across desktop, VS Code, and web. Technology taxonomy, lexical search, Myers diff, and Gemini AI). Passionate about building high-performance, clean-architecture software and developer tools.",
     "totalRepos": 8,
-    "totalStars": 16,
+    "totalStars": 17,
     "primaryLanguages": [
       "TypeScript",
       "Rust",
-      "C++20",
-      "JavaScript"
+      "JavaScript",
+      "C++20"
     ],
     "activeProjectsCount": 4
   },
@@ -22,6 +22,33 @@
       "cp-workspace"
     ],
     "repos": [
+      {
+        "name": "codeshelf",
+        "description": "Local-first snippet & knowledge system across desktop, VS Code, and web. Technology taxonomy, lexical search, Myers diff, and Gemini AI",
+        "html_url": "https://github.com/sagarkrjha/codeshelf",
+        "homepage": "https://codeshelf-app.vercel.app",
+        "stargazers_count": 1,
+        "forks_count": 0,
+        "language": "TypeScript",
+        "topics": [
+          "ai",
+          "code-snippets",
+          "developer-tools",
+          "electron",
+          "gemini",
+          "knowledge-base",
+          "markdown",
+          "monorepo",
+          "pnpm",
+          "react",
+          "snippets",
+          "software-engineering",
+          "typescript",
+          "vscode-extension"
+        ],
+        "fork": false,
+        "updated_at": "2026-12-21T08:39:30Z"
+      },
       {
         "name": "silex",
         "description": "Silex - Native Rust-powered, framework-independent UI component engine and design system",
@@ -110,33 +137,6 @@
         "updated_at": "2026-10-30T15:24:22Z"
       },
       {
-        "name": "codeshelf",
-        "description": "Local-first snippet & knowledge system across desktop, VS Code, and web. Technology taxonomy, lexical search, Myers diff, and Gemini AI",
-        "html_url": "https://github.com/sagarkrjha/codeshelf",
-        "homepage": "https://codeshelf-app.vercel.app",
-        "stargazers_count": 0,
-        "forks_count": 0,
-        "language": "TypeScript",
-        "topics": [
-          "ai",
-          "code-snippets",
-          "developer-tools",
-          "electron",
-          "gemini",
-          "knowledge-base",
-          "markdown",
-          "monorepo",
-          "pnpm",
-          "react",
-          "snippets",
-          "software-engineering",
-          "typescript",
-          "vscode-extension"
-        ],
-        "fork": false,
-        "updated_at": "2026-10-24T02:32:33Z"
-      },
-      {
         "name": "minigit",
         "description": "Git-compatible distributed version control in modern C++20 with SHA-256 CAS, Myers diff, Smart HTTP, Docker, and multi-language SDKs (Rust, Python, Go, JS, Java)",
         "html_url": "https://github.com/sagarkrjha/minigit",
@@ -198,6 +198,14 @@
     ],
     "repoBadges": [
       {
+        "name": "codeshelf",
+        "techStack": [
+          "TypeScript",
+          "React",
+          "Electron"
+        ]
+      },
+      {
         "name": "silex",
         "techStack": [
           "TypeScript",
@@ -235,14 +243,6 @@
         ]
       },
       {
-        "name": "codeshelf",
-        "techStack": [
-          "TypeScript",
-          "React",
-          "Electron"
-        ]
-      },
-      {
         "name": "minigit",
         "techStack": [
           "C++20",
@@ -270,9 +270,9 @@
   "leetcode": {
     "username": "devsagarkrjha",
     "totalSolved": 722,
-    "easySolved": 207,
-    "mediumSolved": 365,
+    "easySolved": 208,
+    "mediumSolved": 364,
     "hardSolved": 150,
-    "totalQuestions": 4151
+    "totalQuestions": 4110
   }
 }
