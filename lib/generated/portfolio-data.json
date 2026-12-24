@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-23T04:04:17.408629004+00:00",
+  "lastUpdated": "2026-12-24T04:10:58.060212580+00:00",
   "profile": {
     "role": "Systems & Full-Stack Developer",
-    "bio": "Engineer specializing in TypeScript, Rust, C++20, JavaScript. Architect of codeshelf (Local-first snippet & knowledge system across desktop, VS Code, and web. Technology taxonomy, lexical search, Myers diff, and Gemini AI). Passionate about building high-performance, clean-architecture software and developer tools.",
+    "bio": "Engineer specializing in TypeScript, Rust, C++20, JavaScript. Architect of codeshelf (Local-first developer memory for code snippets, problem context, and limitations—searchable right inside VS Code with plain JSON storage.). Passionate about building high-performance, clean-architecture software and developer tools.",
     "totalRepos": 8,
     "totalStars": 17,
     "primaryLanguages": [
@@ -24,7 +24,7 @@
     "repos": [
       {
         "name": "codeshelf",
-        "description": "Local-first snippet & knowledge system across desktop, VS Code, and web. Technology taxonomy, lexical search, Myers diff, and Gemini AI",
+        "description": "Local-first developer memory for code snippets, problem context, and limitations—searchable right inside VS Code with plain JSON storage.",
         "html_url": "https://github.com/sagarkrjha/codeshelf",
         "homepage": "https://codeshelf-app.vercel.app",
         "stargazers_count": 1,
@@ -33,12 +33,17 @@
         "topics": [
           "ai",
           "code-snippets",
+          "developer-productivity",
           "developer-tools",
           "electron",
           "gemini",
           "knowledge-base",
+          "knowledge-management",
+          "local-first",
           "markdown",
           "monorepo",
+          "myers-diff",
+          "offline-first",
           "pnpm",
           "react",
           "snippets",
@@ -47,7 +52,7 @@
           "vscode-extension"
         ],
         "fork": false,
-        "updated_at": "2026-12-21T08:39:30Z"
+        "updated_at": "2026-12-23T10:14:25Z"
       },
       {
         "name": "silex",
