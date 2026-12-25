@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-24T04:10:58.060212580+00:00",
+  "lastUpdated": "2026-12-25T03:55:20.978446282+00:00",
   "profile": {
     "role": "Systems & Full-Stack Developer",
-    "bio": "Engineer specializing in TypeScript, Rust, C++20, JavaScript. Architect of codeshelf (Local-first developer memory for code snippets, problem context, and limitations—searchable right inside VS Code with plain JSON storage.). Passionate about building high-performance, clean-architecture software and developer tools.",
+    "bio": "Engineer specializing in TypeScript, Rust, JavaScript, C++20. Architect of codeshelf (Local-first developer memory for code snippets, problem context, and limitations—searchable right inside VS Code with plain JSON storage.). Passionate about building high-performance, clean-architecture software and developer tools.",
     "totalRepos": 8,
     "totalStars": 17,
     "primaryLanguages": [
       "TypeScript",
       "Rust",
-      "C++20",
-      "JavaScript"
+      "JavaScript",
+      "C++20"
     ],
     "activeProjectsCount": 4
   },
@@ -275,9 +275,9 @@
   "leetcode": {
     "username": "devsagarkrjha",
     "totalSolved": 722,
-    "easySolved": 207,
-    "mediumSolved": 365,
+    "easySolved": 208,
+    "mediumSolved": 364,
     "hardSolved": 150,
-    "totalQuestions": 4152
+    "totalQuestions": 4110
   }
 }
