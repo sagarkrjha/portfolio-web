@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-30T04:13:38.500458800+00:00",
+  "lastUpdated": "2026-12-31T04:24:11.887528384+00:00",
   "profile": {
     "role": "Systems & Full-Stack Developer",
-    "bio": "Engineer specializing in TypeScript, Rust, JavaScript, C++20. Architect of codeshelf (Local-first developer memory for code snippets, problem context, and limitations—searchable right inside VS Code with plain JSON storage.). Passionate about building high-performance, clean-architecture software and developer tools.",
+    "bio": "Engineer specializing in TypeScript, Rust, C++20, JavaScript. Architect of codeshelf (Local-first developer memory for code snippets, problem context, and limitations—searchable right inside VS Code with plain JSON storage.). Passionate about building high-performance, clean-architecture software and developer tools.",
     "totalRepos": 8,
     "totalStars": 17,
     "primaryLanguages": [
       "TypeScript",
       "Rust",
-      "JavaScript",
-      "C++20"
+      "C++20",
+      "JavaScript"
     ],
     "activeProjectsCount": 4
   },
